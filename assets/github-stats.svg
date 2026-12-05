@@ -95,7 +95,7 @@
   <!-- 4 Micro KPI Tiles inside Panel 1 -->
   <rect x="48" y="266" width="150" height="36" rx="8" fill="#090909" stroke="#1E1E22"/>
   <text x="58" y="281" fill="#666666" font-size="9.5" class="mono">RACHA ACTUAL</text>
-  <text x="58" y="295" fill="#FF3366" font-size="12.5" font-weight="700" class="mono">01d</text>
+  <text x="58" y="295" fill="#FF3366" font-size="12.5" font-weight="700" class="mono">00d</text>
   <text x="188" y="295" text-anchor="end" fill="#666666" font-size="9.5" class="mono">40 act.</text>
 
   <rect x="208" y="266" width="154" height="36" rx="8" fill="#090909" stroke="#1E1E22"/>
